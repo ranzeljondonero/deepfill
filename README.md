@@ -116,7 +116,7 @@ deepfill/
   qc.py         the QC gate and read-aloud report
 verticals/      one YAML per market
 examples/       fictional leads, fixture sites and mock answers for the demo
-tests/          24 tests, run in CI on Python 3.9 and 3.12
+tests/          24 tests, run in CI on Python 3.10 and 3.13
 ```
 
 ## Part of
