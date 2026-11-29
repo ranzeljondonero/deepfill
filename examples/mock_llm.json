@@ -1,0 +1,33 @@
+{
+  "_about": "Canned LLM answers for the offline demo, keyed by company domain. A real run calls OpenAI or Anthropic instead.",
+  "brightpath-cleaning.example": {
+    "site_ok": true, "off_niche": false, "off_niche_reason": "", "companyShort": "Brightpath",
+    "buildingTypes": {"value": "medical offices and dental practices", "quote": "Most of our clients are medical offices and dental practices"},
+    "serviceArea": {"value": "Greater Dallas Metropolitan Area", "quote": "Serving Dallas, Plano, Frisco, Richardson"},
+    "serviceType": {"value": "janitorial", "quote": "Reliable janitorial service for North Texas businesses"}
+  },
+  "capital-janitorial.example": {
+    "site_ok": true, "off_niche": false, "off_niche_reason": "", "companyShort": "Capital Janitorial",
+    "buildingTypes": {"value": "offices and GP surgeries", "quote": "We clean offices and GP surgeries throughout Leeds"},
+    "serviceArea": {"value": "Leeds", "quote": "throughout Leeds and Bradford"},
+    "serviceType": {"value": "cleaning", "quote": "Office cleaning across West Yorkshire"}
+  },
+  "evergreen-facility.example": {
+    "site_ok": true, "off_niche": true, "off_niche_reason": "security and parking, not cleaning", "companyShort": "Evergreen",
+    "buildingTypes": {"value": "office parks", "quote": "landscaping for office parks across Denver"},
+    "serviceArea": {"value": "Denver", "quote": "office parks across Denver"},
+    "serviceType": {"value": "security", "quote": "Security patrols, parking enforcement"}
+  },
+  "sparkle-office.example": {
+    "site_ok": true, "off_niche": false, "off_niche_reason": "", "companyShort": "SPARKLE OFFICE CARE",
+    "buildingTypes": {"value": "$2M offices and private schools", "quote": "firms with $2M fit-outs, and private schools"},
+    "serviceArea": {"value": "Bristol", "quote": "Contract cleaning for offices in Bristol and Bath"},
+    "serviceType": {"value": "cleaning", "quote": "Contract cleaning for offices"}
+  },
+  "northgate-hygiene.example": {
+    "site_ok": true, "off_niche": false, "off_niche_reason": "", "companyShort": "Northgate",
+    "buildingTypes": {"value": "warehouses and childcare centres", "quote": "looking after warehouses and childcare centres since 2015"},
+    "serviceArea": {"value": "Western Sydney", "quote": ""},
+    "serviceType": {"value": "cleaning", "quote": "Commercial cleaning for Western Sydney"}
+  }
+}

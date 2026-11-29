@@ -1,0 +1,40 @@
+# Commercial cleaning / janitorial companies (US, UK, CA, AU).
+name: Commercial cleaning
+firm_description: a commercial cleaning or janitorial company that cleans other businesses' buildings
+off_niche: Facilities-management giants, security, parking, landscaping, pest control and restoration firms count as off-niche.
+
+variables:
+  - name: buildingTypes
+    ask: The 1 or 2 kinds of buildings they clean most, in plain words a cleaner would use (e.g. "offices and medical practices", "schools and gyms"). Use UK/AU words for UK/AU firms ("surgeries", "warehouses").
+    fallback: offices and practices
+    max_words: 5
+  - name: serviceArea
+    ask: The town or metro they mainly serve, the way a local would say it ("Dallas", "the Bay Area", "Leeds"). Not a county, not a postcode, not "nationwide".
+    fallback: your area
+    kind: area
+    max_words: 3
+  - name: serviceType
+    ask: Their trade in one word.
+    fallback: facilities
+    max_words: 2
+    choices: [cleaning, janitorial, facilities, security, landscaping, pest control, restoration]
+
+read_aloud: "{firstName}, saw {companyShort} looks after {buildingTypes} around {serviceArea}, so this should be relevant."
+
+# Trimmed from the end of company names: "Brightpath Commercial Cleaning Services" -> "Brightpath"
+descriptors: [commercial cleaning services, commercial cleaning, cleaning services, cleaning service, cleaning company,
+              cleaning solutions, janitorial services, janitorial, facility services, facilities management, cleaners,
+              cleaning, hygiene, services]
+
+nav_keywords: [servic, sector, industr, "who-?we-?(serve|clean)", clients, markets, specialt, "areas?", location, coverage, about, commercial, janitorial]
+link_priority:
+  - [sector, industr, "who-?we", clients, markets, specialt]
+  - [area, location, coverage, where-we]
+  - [servic, commercial, janitorial]
+  - [about]
+default_paths: [services, sectors, industries, who-we-serve, service-areas, locations, about]
+
+provider: openai
+model: gpt-4.1-mini
+budget_usd: 15     # real run: ~$0.003 per company
+threads: 12

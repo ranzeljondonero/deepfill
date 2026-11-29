@@ -1,0 +1,36 @@
+# Independent staffing / recruiting firms (US).
+name: Staffing firms
+firm_description: a staffing, recruiting or executive search firm that fills jobs at other companies
+off_niche: HR consultancies, PEOs, payroll providers, job boards, staffing software, training schools and the corporate sites of big national staffing brands count as off-niche.
+
+variables:
+  - name: placesRoles
+    ask: The 1 or 2 kinds of roles they fill most, as a recruiter would say it ("warehouse and forklift staff", "nurses", "accounting roles").
+    fallback: the roles you fill
+    max_words: 5
+  - name: hiresFor
+    ask: The kind of companies they place people at ("manufacturers", "hospitals and clinics", "logistics companies").
+    fallback: your clients
+    max_words: 4
+  - name: town
+    ask: The city or metro their main office serves, the way a local would say it.
+    fallback: your area
+    kind: area
+    max_words: 3
+
+read_aloud: "{firstName}, a question for someone placing {placesRoles} with {hiresFor} around {town}."
+
+descriptors: [staffing services, staffing solutions, staffing agency, staffing group, staffing, recruiting, recruitment,
+              personnel, workforce solutions, search partners, executive search, talent]
+
+nav_keywords: [servic, industr, specialt, sector, division, what-we, who-we, about, contact, location, office, branch, employer, expertise, practice]
+link_priority:
+  - [servic, industr, specialt, sector, division, what-we, expertise, practice]
+  - [location, office, branch, contact]
+  - [about, who-we]
+default_paths: [services, industries, employers, locations, about]
+
+provider: openai
+model: gpt-4.1-mini
+budget_usd: 10
+threads: 12
